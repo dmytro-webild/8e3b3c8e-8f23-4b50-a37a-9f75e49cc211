@@ -62,7 +62,7 @@ export default function LandingPage() {
       }}
       title="Transform Your Smile at 32 Pearls Dental"
       description="Expert dental care, professional treatments, and a welcoming environment. Dr. Dhaval Sood is dedicated to your oral health."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-35g01mm1.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-35g01mm1.jpg?_wi=1"
       imageAlt="32 Pearls Dental Clinic Branding"
       buttons={[
         {
@@ -92,7 +92,7 @@ export default function LandingPage() {
           title: "Available",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-d62nl4c9.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-d62nl4c9.jpg?_wi=1"
       imageAlt="Clinic Location and Environment"
       mediaAnimation="slide-up"
     />
@@ -118,7 +118,7 @@ export default function LandingPage() {
               imageAlt: "Professional Tooth Restoration",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-35g01mm1.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-35g01mm1.jpg?_wi=2",
           imageAlt: "dental clinic tooth replacement service",
         },
         {
@@ -135,7 +135,7 @@ export default function LandingPage() {
               imageAlt: "Comprehensive Dental Exam",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-d62nl4c9.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984133-d62nl4c9.jpg?_wi=2",
           imageAlt: "dental clinic tooth replacement service",
         },
         {
@@ -152,7 +152,7 @@ export default function LandingPage() {
               imageAlt: "Cosmetic Dental Surgery",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984132-bjh4denm.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984132-bjh4denm.jpg?_wi=1",
           imageAlt: "dental clinic tooth replacement service",
         },
       ]}
@@ -248,7 +248,7 @@ export default function LandingPage() {
       tag="Contact Us"
       title="Ready for your best smile?"
       description="Call us to schedule your appointment today or fill the form for inquiries."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984132-bjh4denm.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CM5XB0MaNQEsQZLyRoTaYZIxun/uploaded-1776182984132-bjh4denm.jpg?_wi=2"
       imageAlt="Dental Consultation Room"
       inputPlaceholder="Enter your email for updates"
     />
